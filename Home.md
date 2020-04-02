@@ -7,3 +7,5 @@ The algorithm is planned to be implemented first in GML (Gamemaker Language) for
 I implemented a version of this algorithm in January 2017 and posted about it on Tumblr here: https://rathest-off-topic.tumblr.com/post/155882025043/finally-version-10-of-my-new-procedural
 
 Unfortunately, I have since lost the code from that January 2017 implementation. I'm currently working on re-creating it in my spare time, and so I will be uploading code to this repository as I finish rewriting it.
+
+--Rathest
