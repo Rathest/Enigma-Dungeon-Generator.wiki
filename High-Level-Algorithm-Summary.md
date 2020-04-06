@@ -21,4 +21,4 @@ The Enigma Dungeon Generator works in 4 steps.
 
 
 By randomizing the planning array and the exact size and location of rooms withing their regions, many layouts can be generated.
-!(https://i.imgur.com/qybr386.gif)
+![](https://i.imgur.com/qybr386.gif)
