@@ -18,3 +18,7 @@ The Enigma Dungeon Generator works in 4 steps.
 4: Create hallways to connect doorways of neighboring regions.
 
 ![Step 4](https://i.imgur.com/ahoKqKY.png)
+
+
+By randomizing the planning array and the exact size and location of rooms withing their regions, many layouts can be generated.
+!(https://i.imgur.com/qybr386.gif)
